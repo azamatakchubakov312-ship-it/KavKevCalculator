@@ -41,8 +41,6 @@ data class Product(val name: String, val unit: String, val price: Double, val ca
 
 private val products = listOf(
     // Основные позиции ассортимента — в порядке накладной
-    Product("Классика", "шт", 85.0, "Сэндвичи и фастфуд"),
-    Product("Ассорти", "шт", 100.0, "Сэндвичи и фастфуд"),
     Product("Сэндвич Майонез", "шт", 85.0, "Сэндвичи и фастфуд"),
     Product("Сэндвич Кетчуп", "шт", 85.0, "Сэндвичи и фастфуд"),
     Product("Chicken гриль", "шт", 100.0, "Сэндвичи и фастфуд"),
